@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">CountApp</string>
+    <string name="count">0</string>
+</resources>
